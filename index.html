@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEOXTRIXX TOPUP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>NEOXTRIXX TOPUP</h1>
+    <p>Top-up game cepat, format pesanan otomatis ke WhatsApp</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Pilih Game</h2>
+      <div id="game-list" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Pilih Nominal</h2>
+      <div id="paket-list" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Data Akun & Checkout</h2>
+      <label for="user-id">User ID / UID</label>
+      <input id="user-id" type="text" placeholder="Contoh: 123456789" />
+
+      <label for="zone-id">Zone / Server ID (opsional)</label>
+      <input id="zone-id" type="text" placeholder="Contoh: 2468" />
+
+      <label for="metode-bayar">Metode Pembayaran</label>
+      <select id="metode-bayar">
+        <option value="QRIS (Konfirmasi Admin)">QRIS (Konfirmasi Admin)</option>
+        <option value="DANA">DANA</option>
+        <option value="GoPay / OVO">GoPay / OVO</option>
+        <option value="Transfer Bank">Transfer Bank</option>
+      </select>
+
+      <div class="ringkasan">
+        <span>Total Bayar</span>
+        <strong id="total-harga">Rp0</strong>
+      </div>
+
+      <button id="btn-pesan" class="btn-wa" type="button">
+        Pesan via WhatsApp
+      </button>
+      <p class="catatan">
+        Setelah klik, kamu akan diarahkan ke WhatsApp dengan detail pesanan siap kirim.
+      </p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>    
